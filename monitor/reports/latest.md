@@ -1,6 +1,6 @@
 # BID monitor digest
 
-- Generated: `2026-11-29T08:50:22.681389+03:00` (Europe/Moscow)
+- Generated: `2026-11-29T20:50:18.713993+03:00` (Europe/Moscow)
 - Window: last **12** hours
 - Host: VPS `/opt/test_BID_AI`
 - Git HEAD: `54066b4 fix(monitor): restore Influx graphs WRITE-only and stop ENOSPC false alerts.`
