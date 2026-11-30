@@ -1,24 +1,25 @@
 # BID monitor digest
 
-- Generated: `2026-11-29T20:50:18.713993+03:00` (Europe/Moscow)
+- Generated: `2026-11-30T08:50:02.749678+03:00` (Europe/Moscow)
 - Window: last **12** hours
 - Host: VPS `/opt/test_BID_AI`
 - Git HEAD: `54066b4 fix(monitor): restore Influx graphs WRITE-only and stop ENOSPC false alerts.`
 
 ## Influx volume
 
+- `bid_failure`: 1 точек (~1д)
 - `bid_lk_pytest`: 60 точек (~1д)
 - `bid_lk_run`: 1152 точек (~1д)
 - `bid_run`: 10 точек (~1д)
 
 ## Failures (bid_failure)
 
-(ошибок bid_failure за период нет)
+- `2026-11-30 05:41:23.332575+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/error/500 | HTTP 500 | ЛК вернул HTTP error page после входа, URL: https://lk.bid.gazprom-neft.ru/error/500
 
 ## health.log (FAIL/ERROR/WARN/ImportError)
 
 ```
-(совпадений нет)
+  (Session info: chrome=157.0.8103.38); For documentation on this error, please visit: https://www.sel. Повтор через 3 с (слот 5xx не greening)…
 ```
 
 ## lk-pytest.log (FAIL/ERROR/ImportError|failed=)
