@@ -1,29 +1,27 @@
 # BID monitor digest
 
-- Generated: `2026-11-30T20:50:22.684464+03:00` (Europe/Moscow)
+- Generated: `2026-12-01T08:50:01.753230+03:00` (Europe/Moscow)
 - Window: last **12** hours
 - Host: VPS `/opt/test_BID_AI`
 - Git HEAD: `54066b4 fix(monitor): restore Influx graphs WRITE-only and stop ENOSPC false alerts.`
 
 ## Influx volume
 
-- `bid_failure`: 2 точек (~1д)
+- `bid_failure`: 4 точек (~1д)
 - `bid_lk_pytest`: 60 точек (~1д)
 - `bid_lk_run`: 1152 точек (~1д)
 - `bid_run`: 10 точек (~1д)
 
 ## Failures (bid_failure)
 
-- `2026-11-30 15:05:52.334649+00:00` | Лендинг + мин ЛК (5 мин) | `lk_chatbot_topics` | ЛК: темы чат-бота | lk_chatbot_topics | lk | https://lk.bid.gazprom-neft.ru/service-providers | ЛК: после открытия чата темы не отображаются. Текст: 'Ассистент\nНеизвестная ошибка\n\nСейчас ассистент недоступен — попробуйте вернуться позже или обратитесь в поддержку\n'
+- `2026-11-30 19:24:00.986378+00:00` | Боевой прогон ЛК (2 ч) | `test_lk_accreditation_apply_button_without_submit` | tests/lk/test_lk_accreditation.py::test_lk_accreditation_apply_button_without_submit | test_lk_accreditation_apply_button_without_submit | Failed: Раздел «Аккредитация» не загрузился или нет текущего уровня
+- `2026-11-30 19:24:00.986378+00:00` | Боевой прогон ЛК (2 ч) | `test_lk_accreditation_current_level_displayed` | tests/lk/test_lk_accreditation.py::test_lk_accreditation_current_level_displayed | test_lk_accreditation_current_level_displayed | LkPageError: Не отображается текущий уровень аккредитации
+- `2026-11-30 19:24:00.986378+00:00` | Боевой прогон ЛК (2 ч) | `test_lk_accreditation_level_selection_visible` | tests/lk/test_lk_accreditation.py::test_lk_accreditation_level_selection_visible | test_lk_accreditation_level_selection_visible | Failed: Раздел «Аккредитация» не загрузился или нет текущего уровня
 
 ## health.log (FAIL/ERROR/WARN/ImportError)
 
 ```
-  (Session info: chrome=157.0.8103.38); For documentation on this error, please visit: https://www.sel. Повтор через 3 с (слот 5xx не greening)…
-[FAIL] lk_chatbot_topics 207ms ЛК: после открытия чата темы не отображаются. Текст: 'Ассистент\nНеизвестная ошибка\n\nСейчас ассистент недоступен — попробуйте вернуться позже или обратитесь в поддержку\n'
-Alert suppressed: health fail streak 1/2
-Metrics sent to InfluxDB (run_status=fail)
-Health monitor finished in 47.8s — FAIL (run_status=fail)
+main_page FAIL (landing timeout: bid.gazprom-neft.ru), повтор через 10 с (ещё 1 раз)…
 ```
 
 ## lk-pytest.log (FAIL/ERROR/ImportError|failed=)
