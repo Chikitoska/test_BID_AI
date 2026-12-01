@@ -1,27 +1,33 @@
 # BID monitor digest
 
-- Generated: `2026-12-01T08:50:01.753230+03:00` (Europe/Moscow)
+- Generated: `2026-12-01T20:50:03.875054+03:00` (Europe/Moscow)
 - Window: last **12** hours
 - Host: VPS `/opt/test_BID_AI`
 - Git HEAD: `54066b4 fix(monitor): restore Influx graphs WRITE-only and stop ENOSPC false alerts.`
 
 ## Influx volume
 
-- `bid_failure`: 4 точек (~1д)
+- `bid_failure`: 5 точек (~1д)
 - `bid_lk_pytest`: 60 точек (~1д)
 - `bid_lk_run`: 1152 точек (~1д)
 - `bid_run`: 10 точек (~1д)
 
 ## Failures (bid_failure)
 
-- `2026-11-30 19:24:00.986378+00:00` | Боевой прогон ЛК (2 ч) | `test_lk_accreditation_apply_button_without_submit` | tests/lk/test_lk_accreditation.py::test_lk_accreditation_apply_button_without_submit | test_lk_accreditation_apply_button_without_submit | Failed: Раздел «Аккредитация» не загрузился или нет текущего уровня
-- `2026-11-30 19:24:00.986378+00:00` | Боевой прогон ЛК (2 ч) | `test_lk_accreditation_current_level_displayed` | tests/lk/test_lk_accreditation.py::test_lk_accreditation_current_level_displayed | test_lk_accreditation_current_level_displayed | LkPageError: Не отображается текущий уровень аккредитации
-- `2026-11-30 19:24:00.986378+00:00` | Боевой прогон ЛК (2 ч) | `test_lk_accreditation_level_selection_visible` | tests/lk/test_lk_accreditation.py::test_lk_accreditation_level_selection_visible | test_lk_accreditation_level_selection_visible | Failed: Раздел «Аккредитация» не загрузился или нет текущего уровня
+- `2026-12-01 13:06:57.595942+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/error/500 | HTTP 500 | ЛК вернул HTTP error page после входа, URL: https://lk.bid.gazprom-neft.ru/error/500
+- `2026-12-01 11:06:23.862455+00:00` | Лендинг + мин ЛК (5 мин) | `lk_company_badge` | ЛК: компания в шапке | lk_company_badge | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
 
 ## health.log (FAIL/ERROR/WARN/ImportError)
 
 ```
-main_page FAIL (landing timeout: bid.gazprom-neft.ru), повтор через 10 с (ещё 1 раз)…
+[FAIL] lk_company_badge 45238ms Message:
+Alert suppressed: health failure classified as autotest (UI flake / Chrome/WebDriver) — Grafana orange; not paging as LK/PROD down
+Health monitor finished in 79.3s — FAIL_AUTOTEST (run_status=autotest)
+[lk] 4xx/5xx на попытке 1/2: ЛК вернул HTTP error page после входа, URL: https://lk.bid.gazprom-neft.ru/error/500. Повтор через 10 с (слот 5xx не greening)…
+[lk_chatbot_events] posts=10 events=['eventType:1', 'lk_assistant_open_chat:click', 'lk_assistant_click_option:click', 'lk_assistant_click_option:click', 'lk_assistant_click_option:click', 'eventType:1', 'eventType:1', 'eventType:1', 'lk_error_500:change', 'eventType:1'] uids=['b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001'] page=200 spa_status=[200, 200, 200, 200, 200, 200, 200, 200, 200, 200] spa_err=[]
+[FAIL] lk_auth_login 35795ms ЛК вернул HTTP error page после входа, URL: https://lk.bid.gazprom-neft.ru/error/500
+Metrics sent to InfluxDB (run_status=fail)
+Health monitor finished in 111.1s — FAIL (run_status=fail)
 ```
 
 ## lk-pytest.log (FAIL/ERROR/ImportError|failed=)
