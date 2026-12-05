@@ -1,25 +1,27 @@
 # BID monitor digest
 
-- Generated: `2026-12-05T08:50:03.868888+03:00` (Europe/Moscow)
+- Generated: `2026-12-05T20:50:03.882958+03:00` (Europe/Moscow)
 - Window: last **12** hours
 - Host: VPS `/opt/test_BID_AI`
 - Git HEAD: `54066b4 fix(monitor): restore Influx graphs WRITE-only and stop ENOSPC false alerts.`
 
 ## Influx volume
 
-- `bid_failure`: 39 точек (~1д)
+- `bid_failure`: 1 точек (~1д)
 - `bid_lk_pytest`: 60 точек (~1д)
 - `bid_lk_run`: 1152 точек (~1д)
 - `bid_run`: 10 точек (~1д)
 
 ## Failures (bid_failure)
 
-(ошибок bid_failure за период нет)
+- `2026-12-05 14:50:38.443353+00:00` | Лендинг + мин ЛК (5 мин) | `health_ui` | health_ui | health_ui | landing | https://bid.gazprom-neft.ru/ | Message: timeout: Timed out receiving message from renderer: -0.001 (Session info: chrome=157.0.8103.38)
 
 ## health.log (FAIL/ERROR/WARN/ImportError)
 
 ```
-(совпадений нет)
+Alert suppressed: health fail streak 1/2
+Metrics sent to InfluxDB (run_status=fail)
+Health monitor finished in 33.9s — FAIL (run_status=fail)
 ```
 
 ## lk-pytest.log (FAIL/ERROR/ImportError|failed=)
