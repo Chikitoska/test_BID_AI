@@ -1,25 +1,26 @@
 # BID monitor digest
 
-- Generated: `2026-12-06T20:50:01.572895+03:00` (Europe/Moscow)
+- Generated: `2026-12-07T08:50:03.870646+03:00` (Europe/Moscow)
 - Window: last **12** hours
 - Host: VPS `/opt/test_BID_AI`
 - Git HEAD: `54066b4 fix(monitor): restore Influx graphs WRITE-only and stop ENOSPC false alerts.`
 
 ## Influx volume
 
-- `bid_failure`: 4 точек (~1д)
+- `bid_failure`: 3 точек (~1д)
 - `bid_lk_pytest`: 60 точек (~1д)
 - `bid_lk_run`: 1152 точек (~1д)
 - `bid_run`: 10 точек (~1д)
 
 ## Failures (bid_failure)
 
-(ошибок bid_failure за период нет)
+- `2026-12-06 20:05:38.840892+00:00` | Лендинг + мин ЛК (5 мин) | `health_ui` | health_ui | health_ui | landing | https://bid.gazprom-neft.ru/ | Message: timeout: Timed out receiving message from renderer: -0.001 (Session info: chrome=157.0.8103.38)
+- `2026-12-06 18:17:27.852661+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message: timeout: Timed out receiving message from renderer: -0.001 (Session info: chrome=157.0.8103.38)
+- `2026-12-07 03:25:19.418113+00:00` | Боевой прогон ЛК (2 ч) | `test_lk_accreditation_apply_button_without_submit` | tests/lk/test_lk_accreditation.py::test_lk_accreditation_apply_button_without_submit | test_lk_accreditation_apply_button_without_submit | Failed: Раздел «Аккредитация» не загрузился или нет текущего уровня
 
 ## health.log (FAIL/ERROR/WARN/ImportError)
 
 ```
-  (Session info: chrome=157.0.8103.38); For documentation on this error, please visit: https://www.sel. Повтор через 3 с (слот 5xx не greening)…
 main_page FAIL (landing timeout: bid.gazprom-neft.ru), повтор через 10 с (ещё 1 раз)…
 ```
 
