@@ -1,6 +1,6 @@
 # BID monitor digest
 
-- Generated: `2026-12-10T20:50:03.875800+03:00` (Europe/Moscow)
+- Generated: `2026-12-11T08:50:03.908147+03:00` (Europe/Moscow)
 - Window: last **12** hours
 - Host: VPS `/opt/test_BID_AI`
 - Git HEAD: `54066b4 fix(monitor): restore Influx graphs WRITE-only and stop ENOSPC false alerts.`
@@ -14,18 +14,12 @@
 
 ## Failures (bid_failure)
 
-- `2026-12-10 10:26:07.870703+00:00` | Лендинг + мин ЛК (5 мин) | `landing_chatbot_events` | Лендинг: SPA UUID в events чат-бота | landing_chatbot_events | landing | https://bid.gazprom-neft.ru/ | landing_chatbot: POST /events не обнаружен (harness: страница 200, сниффер пуст)
-- `2026-12-10 08:31:18.214042+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/error/500 | HTTP 500 | ЛК вернул HTTP error page после входа, URL: https://lk.bid.gazprom-neft.ru/error/500
-- `2026-12-10 08:26:27.521600+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/error/500 | HTTP 500 | ЛК вернул HTTP error page после входа, URL: https://lk.bid.gazprom-neft.ru/error/500
-- `2026-12-10 06:56:26.989964+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/error/500 | HTTP 500 | ЛК вернул HTTP error page после входа, URL: https://lk.bid.gazprom-neft.ru/error/500
-- `2026-12-10 06:52:03.298933+00:00` | Лендинг + мин ЛК (5 мин) | `lk_company_badge` | ЛК: компания в шапке | lk_company_badge | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+(ошибок bid_failure за период нет)
 
 ## health.log (FAIL/ERROR/WARN/ImportError)
 
 ```
-[FAIL] landing_chatbot_events 12495ms landing_chatbot: POST /events не обнаружен (harness: страница 200, сниффер пуст)
-Alert suppressed: health failure classified as autotest (UI flake / Chrome/WebDriver) — Grafana orange; not paging as LK/PROD down
-Health monitor finished in 64.6s — FAIL_AUTOTEST (run_status=autotest)
+(совпадений нет)
 ```
 
 ## lk-pytest.log (FAIL/ERROR/ImportError|failed=)
