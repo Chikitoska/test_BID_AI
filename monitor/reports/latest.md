@@ -1,25 +1,29 @@
 # BID monitor digest
 
-- Generated: `2026-12-11T20:50:01.168450+03:00` (Europe/Moscow)
+- Generated: `2026-12-12T08:50:03.892015+03:00` (Europe/Moscow)
 - Window: last **12** hours
 - Host: VPS `/opt/test_BID_AI`
 - Git HEAD: `54066b4 fix(monitor): restore Influx graphs WRITE-only and stop ENOSPC false alerts.`
 
 ## Influx volume
 
-- `bid_failure`: 1 точек (~1д)
+- `bid_failure`: 4 точек (~1д)
 - `bid_lk_pytest`: 60 точек (~1д)
 - `bid_lk_run`: 1152 точек (~1д)
 - `bid_run`: 10 точек (~1д)
 
 ## Failures (bid_failure)
 
-- `2026-12-11 07:42:31.936357+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/error/500 | HTTP 500 | ЛК вернул HTTP error page после входа, URL: https://lk.bid.gazprom-neft.ru/error/500
+- `2026-12-12 02:36:30.997324+00:00` | Лендинг + мин ЛК (5 мин) | `lk_company_badge` | ЛК: компания в шапке | lk_company_badge | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2026-12-12 05:32:33.813777+00:00` | Боевой прогон ЛК (2 ч) | `test_company_in_service_provider` | tests/lk/test_lk_auth.py::test_company_in_service_provider | test_company_in_service_provider | lk | https://processor.gazprom-neft.ru/ | TimeoutException: Processor: не видно «компания» (.User-Info) после 2 попыток по 45s. URL=https://processor.gazprom-neft.ru/. Message: Processor: «компания» не найдено в шапке/iframe. URL=https://processor.gazprom-neft.ru/
+- `2026-12-12 05:32:33.813777+00:00` | Боевой прогон ЛК (2 ч) | `test_fio_in_service_provider` | tests/lk/test_lk_auth.py::test_fio_in_service_provider | test_fio_in_service_provider | lk | https://processor.gazprom-neft.ru/ | TimeoutException: Processor: не видно «ФИО» (.User-Name) после 2 попыток по 45s. URL=https://processor.gazprom-neft.ru/. Message: Processor: «ФИО» не найдено в шапке/iframe. URL=https://processor.gazprom-neft.ru/
 
 ## health.log (FAIL/ERROR/WARN/ImportError)
 
 ```
-(совпадений нет)
+[FAIL] lk_company_badge 45198ms Message:
+Alert suppressed: health failure classified as autotest (UI flake / Chrome/WebDriver) — Grafana orange; not paging as LK/PROD down
+Health monitor finished in 87.5s — FAIL_AUTOTEST (run_status=autotest)
 ```
 
 ## lk-pytest.log (FAIL/ERROR/ImportError|failed=)
