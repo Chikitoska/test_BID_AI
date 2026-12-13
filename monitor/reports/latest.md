@@ -1,21 +1,20 @@
 # BID monitor digest
 
-- Generated: `2026-12-12T20:50:03.887353+03:00` (Europe/Moscow)
+- Generated: `2026-12-13T08:50:02.098268+03:00` (Europe/Moscow)
 - Window: last **12** hours
 - Host: VPS `/opt/test_BID_AI`
 - Git HEAD: `54066b4 fix(monitor): restore Influx graphs WRITE-only and stop ENOSPC false alerts.`
 
 ## Influx volume
 
-- `bid_failure`: 5 точек (~1д)
+- `bid_failure`: 2 точек (~1д)
 - `bid_lk_pytest`: 60 точек (~1д)
 - `bid_lk_run`: 1152 точек (~1д)
 - `bid_run`: 10 точек (~1д)
 
 ## Failures (bid_failure)
 
-- `2026-12-12 07:32:38.626779+00:00` | Боевой прогон ЛК (2 ч) | `test_company_in_service_provider` | tests/lk/test_lk_auth.py::test_company_in_service_provider | test_company_in_service_provider | lk | https://processor.gazprom-neft.ru/ | TimeoutException: Processor: не видно «компания» (.User-Info) после 2 попыток по 45s. URL=https://processor.gazprom-neft.ru/. Message: Processor: «компания» не найдено в шапке/iframe. URL=https://processor.gazprom-neft.ru/
-- `2026-12-12 07:32:38.626779+00:00` | Боевой прогон ЛК (2 ч) | `test_fio_in_service_provider` | tests/lk/test_lk_auth.py::test_fio_in_service_provider | test_fio_in_service_provider | lk | https://processor.gazprom-neft.ru/ | TimeoutException: Processor: не видно «ФИО» (.User-Name) после 2 попыток по 45s. URL=https://processor.gazprom-neft.ru/. Message: Processor: «ФИО» не найдено в шапке/iframe. URL=https://processor.gazprom-neft.ru/
+(ошибок bid_failure за период нет)
 
 ## health.log (FAIL/ERROR/WARN/ImportError)
 
