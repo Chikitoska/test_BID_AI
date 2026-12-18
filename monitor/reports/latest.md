@@ -1,6 +1,6 @@
 # BID monitor digest
 
-- Generated: `2026-12-17T20:50:10.610445+03:00` (Europe/Moscow)
+- Generated: `2026-12-18T08:50:03.861223+03:00` (Europe/Moscow)
 - Window: last **12** hours
 - Host: VPS `/opt/test_BID_AI`
 - Git HEAD: `54066b4 fix(monitor): restore Influx graphs WRITE-only and stop ENOSPC false alerts.`
@@ -14,14 +14,12 @@
 
 ## Failures (bid_failure)
 
-- `2026-12-17 12:36:35.703531+00:00` | Лендинг + мин ЛК (5 мин) | `lk_company_badge` | ЛК: компания в шапке | lk_company_badge | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+(ошибок bid_failure за период нет)
 
 ## health.log (FAIL/ERROR/WARN/ImportError)
 
 ```
-[FAIL] lk_company_badge 45206ms Message:
-Alert suppressed: health failure classified as autotest (UI flake / Chrome/WebDriver) — Grafana orange; not paging as LK/PROD down
-Health monitor finished in 91.1s — FAIL_AUTOTEST (run_status=autotest)
+(совпадений нет)
 ```
 
 ## lk-pytest.log (FAIL/ERROR/ImportError|failed=)
