@@ -1,13 +1,12 @@
 # BID monitor digest
 
-- Generated: `2026-12-19T08:50:03.871602+03:00` (Europe/Moscow)
+- Generated: `2026-12-19T20:50:03.886899+03:00` (Europe/Moscow)
 - Window: last **12** hours
 - Host: VPS `/opt/test_BID_AI`
 - Git HEAD: `54066b4 fix(monitor): restore Influx graphs WRITE-only and stop ENOSPC false alerts.`
 
 ## Influx volume
 
-- `bid_failure`: 2 точек (~1д)
 - `bid_lk_pytest`: 60 точек (~1д)
 - `bid_lk_run`: 1152 точек (~1д)
 - `bid_run`: 10 точек (~1д)
@@ -19,7 +18,7 @@
 ## health.log (FAIL/ERROR/WARN/ImportError)
 
 ```
-(совпадений нет)
+[lk_chatbot_events] posts=10 events=['eventType:1', 'lk_assistant_open_chat:click', 'lk_assistant_click_option:click', 'lk_assistant_click_option:click', 'lk_assistant_click_option:click', 'eventType:1', 'eventType:1', 'eventType:1', 'lk_error_500:change', 'eventType:1'] uids=['b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001'] page=200 spa_status=[200, 200, 200, 200, 200, 200, 200, 200, 200, 200] spa_err=[]
 ```
 
 ## lk-pytest.log (FAIL/ERROR/ImportError|failed=)
