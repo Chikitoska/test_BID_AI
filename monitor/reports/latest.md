@@ -1,25 +1,40 @@
 # BID monitor digest
 
-- Generated: `2026-12-22T08:50:03.884427+03:00` (Europe/Moscow)
+- Generated: `2026-12-22T20:50:00.172795+03:00` (Europe/Moscow)
 - Window: last **12** hours
 - Host: VPS `/opt/test_BID_AI`
 - Git HEAD: `54066b4 fix(monitor): restore Influx graphs WRITE-only and stop ENOSPC false alerts.`
 
 ## Influx volume
 
-- `bid_failure`: 18 точек (~1д)
+- `bid_failure`: 4 точек (~1д)
 - `bid_lk_pytest`: 60 точек (~1д)
 - `bid_lk_run`: 1152 точек (~1д)
 - `bid_run`: 10 точек (~1д)
 
 ## Failures (bid_failure)
 
-(ошибок bid_failure за период нет)
+- `2026-12-22 08:26:59.021485+00:00` | Лендинг + мин ЛК (5 мин) | `landing_chatbot_icon` | Лендинг: иконка чат-бота | landing_chatbot_icon | landing | https://bid.gazprom-neft.ru/ | Лендинг: иконка чат-бота не отображается
+- `2026-12-22 11:06:08.402194+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/error/500 | HTTP 500 | ЛК вернул HTTP error page после входа, URL: https://lk.bid.gazprom-neft.ru/error/500
+- `2026-12-22 10:18:44.177486+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | signal 15: health превысил слот 5 мин
+- `2026-12-22 10:06:23.835595+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/error/500 | HTTP 500 | ЛК вернул HTTP error page после входа, URL: https://lk.bid.gazprom-neft.ru/error/500
 
 ## health.log (FAIL/ERROR/WARN/ImportError)
 
 ```
-(совпадений нет)
+[lk_chatbot_events] posts=9 events=['eventType:1', 'lk_assistant_open_chat:click', 'lk_assistant_click_option:click', 'lk_assistant_click_option:click', 'lk_assistant_click_option:click', 'eventType:1', 'eventType:1', 'lk_error_500:change', 'eventType:1'] uids=['b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001', 'b1d00000-0000-4000-a000-000000000001'] page=200 spa_status=[200, 200, 200, 200, 200, 200, 200, 200] spa_err=[]
+[lk] 4xx/5xx на попытке 1/2: ЛК вернул HTTP error page после входа, URL: https://lk.bid.gazprom-neft.ru/error/500. Повтор через 10 с (слот 5xx не greening)…
+[FAIL] lk_auth_login 13369ms ЛК вернул HTTP error page после входа, URL: https://lk.bid.gazprom-neft.ru/error/500
+Metrics sent to InfluxDB (run_status=fail)
+Health monitor finished in 77.7s — FAIL (run_status=fail)
+[FAIL] lk_auth_login 32466ms signal 15: health превысил слот 5 мин
+Alert suppressed: health fail streak 1/2
+Metrics sent to InfluxDB (run_status=fail)
+Health monitor finished in 219.6s — FAIL (run_status=fail)
+[lk] 4xx/5xx на попытке 1/2: ЛК вернул HTTP error page после входа, URL: https://lk.bid.gazprom-neft.ru/error/500. Повтор через 10 с (слот 5xx не greening)…
+[FAIL] lk_auth_login 11785ms ЛК вернул HTTP error page после входа, URL: https://lk.bid.gazprom-neft.ru/error/500
+Metrics sent to InfluxDB (run_status=fail)
+Health monitor finished in 62.4s — FAIL (run_status=fail)
 ```
 
 ## lk-pytest.log (FAIL/ERROR/ImportError|failed=)
