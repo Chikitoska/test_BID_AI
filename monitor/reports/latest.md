@@ -1,25 +1,30 @@
 # BID monitor digest
 
-- Generated: `2026-12-24T08:50:03.893645+03:00` (Europe/Moscow)
+- Generated: `2026-12-24T20:50:00.325576+03:00` (Europe/Moscow)
 - Window: last **12** hours
 - Host: VPS `/opt/test_BID_AI`
 - Git HEAD: `54066b4 fix(monitor): restore Influx graphs WRITE-only and stop ENOSPC false alerts.`
 
 ## Influx volume
 
-- `bid_failure`: 6 точек (~1д)
+- `bid_failure`: 4 точек (~1д)
 - `bid_lk_pytest`: 60 точек (~1д)
 - `bid_lk_run`: 1152 точек (~1д)
 - `bid_run`: 10 точек (~1д)
 
 ## Failures (bid_failure)
 
-(ошибок bid_failure за период нет)
+- `2026-12-24 12:41:13.927537+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/error/500 | HTTP 500 | ЛК вернул HTTP error page после входа, URL: https://lk.bid.gazprom-neft.ru/error/500
+- `2026-12-24 08:46:53.383450+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/error/500 | HTTP 500 | ЛК вернул HTTP error page после входа, URL: https://lk.bid.gazprom-neft.ru/error/500
+- `2026-12-24 08:21:33.746454+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/error/500 | HTTP 500 | ЛК вернул HTTP error page после входа, URL: https://lk.bid.gazprom-neft.ru/error/500
+- `2026-12-24 15:35:44.263016+00:00` | Лендинг + мин ЛК (5 мин) | `lk_chatbot_topics` | ЛК: темы чат-бота | lk_chatbot_topics | lk | https://lk.bid.gazprom-neft.ru/service-providers | ЛК: после открытия чата темы не отображаются. Текст: 'Ассистент\n'
 
 ## health.log (FAIL/ERROR/WARN/ImportError)
 
 ```
-(совпадений нет)
+[FAIL] lk_chatbot_topics 12493ms ЛК: после открытия чата темы не отображаются. Текст: 'Ассистент\n'
+Alert suppressed: health failure classified as autotest (UI flake / Chrome/WebDriver) — Grafana orange; not paging as LK/PROD down
+Health monitor finished in 41.2s — FAIL_AUTOTEST (run_status=autotest)
 ```
 
 ## lk-pytest.log (FAIL/ERROR/ImportError|failed=)
