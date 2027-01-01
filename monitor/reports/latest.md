@@ -1,99 +1,100 @@
 # BID monitor digest
 
-- Generated: `2027-01-01T08:50:03.878731+03:00` (Europe/Moscow)
+- Generated: `2027-01-01T20:50:02.952974+03:00` (Europe/Moscow)
 - Window: last **12** hours
 - Host: VPS `/opt/test_BID_AI`
 - Git HEAD: `54066b4 fix(monitor): restore Influx graphs WRITE-only and stop ENOSPC false alerts.`
 
 ## Influx volume
 
-- `bid_failure`: 251 точек (~1д)
+- `bid_failure`: 249 точек (~1д)
 - `bid_lk_pytest`: 60 точек (~1д)
 - `bid_lk_run`: 1152 точек (~1д)
 - `bid_run`: 10 точек (~1д)
 
 ## Failures (bid_failure)
 
-- `2027-01-01 05:46:02.075095+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 05:41:57.786879+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 05:16:01.754244+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 05:11:01.901136+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 05:06:02.642456+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 05:01:03.346852+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 04:56:02.925559+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 04:51:04.111646+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 04:46:03.198771+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 04:41:02.164935+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 04:36:02.175151+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 04:31:02.470338+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 04:26:02.304929+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 04:21:02.032710+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 04:16:03.214070+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 04:11:02.974314+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 04:06:02.790726+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 04:01:04.392359+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 03:56:00.167611+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 03:51:00.288824+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 03:46:02.265491+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 03:42:08.411593+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 03:16:02.991907+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 03:11:05.907151+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 03:06:04.124183+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 03:01:00.744727+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 02:56:02.165125+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 02:51:02.352158+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 02:46:02.439018+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 02:41:01.967533+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 02:36:02.045399+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 02:31:01.970029+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 02:26:02.160041+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 02:21:01.066530+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 02:16:02.847283+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 02:11:03.691081+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 02:06:03.370370+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 02:01:05.676982+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 01:56:02.975082+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 01:51:02.583536+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
-- `2027-01-01 05:41:01.162784+00:00` | Боевой прогон ЛК (2 ч) | `pytest` | Pytest: упало 5 из 5 | INTERNALERROR>     self._report_item(result) INTERNALERROR>   File "/opt/test_BID_AI/.venv/lib/python3.12/site-packages/allure_commons/logger.py", line 25, in _report_item INTERNALERROR>     with io.open(self._report_dir / filename, "w", encoding="utf8") as json_file: INTERNALERROR>          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ INTERNALERROR> FileNotFoundError: [Errno 2] 
-- `2027-01-01 03:41:08.888698+00:00` | Боевой прогон ЛК (2 ч) | `pytest` | Pytest: упало 5 из 5 | INTERNALERROR>     self._report_item(result) INTERNALERROR>   File "/opt/test_BID_AI/.venv/lib/python3.12/site-packages/allure_commons/logger.py", line 25, in _report_item INTERNALERROR>     with io.open(self._report_dir / filename, "w", encoding="utf8") as json_file: INTERNALERROR>          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ INTERNALERROR> FileNotFoundError: [Errno 2] 
-- `2027-01-01 01:41:09.729771+00:00` | Боевой прогон ЛК (2 ч) | `pytest` | Pytest: упало 5 из 5 | INTERNALERROR>     self._report_item(result) INTERNALERROR>   File "/opt/test_BID_AI/.venv/lib/python3.12/site-packages/allure_commons/logger.py", line 25, in _report_item INTERNALERROR>     with io.open(self._report_dir / filename, "w", encoding="utf8") as json_file: INTERNALERROR>          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ INTERNALERROR> FileNotFoundError: [Errno 2] 
-- `2026-12-31 23:41:26.827421+00:00` | Боевой прогон ЛК (2 ч) | `pytest` | Pytest: упало 5 из 5 | INTERNALERROR>     self._report_item(result) INTERNALERROR>   File "/opt/test_BID_AI/.venv/lib/python3.12/site-packages/allure_commons/logger.py", line 25, in _report_item INTERNALERROR>     with io.open(self._report_dir / filename, "w", encoding="utf8") as json_file: INTERNALERROR>          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ INTERNALERROR> FileNotFoundError: [Errno 2] 
-- `2026-12-31 21:41:26.078948+00:00` | Боевой прогон ЛК (2 ч) | `pytest` | Pytest: упало 5 из 5 | INTERNALERROR>     self._report_item(result) INTERNALERROR>   File "/opt/test_BID_AI/.venv/lib/python3.12/site-packages/allure_commons/logger.py", line 25, in _report_item INTERNALERROR>     with io.open(self._report_dir / filename, "w", encoding="utf8") as json_file: INTERNALERROR>          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ INTERNALERROR> FileNotFoundError: [Errno 2] 
-- `2026-12-31 19:41:30.366745+00:00` | Боевой прогон ЛК (2 ч) | `pytest` | Pytest: упало 5 из 5 | INTERNALERROR>     self._report_item(result) INTERNALERROR>   File "/opt/test_BID_AI/.venv/lib/python3.12/site-packages/allure_commons/logger.py", line 25, in _report_item INTERNALERROR>     with io.open(self._report_dir / filename, "w", encoding="utf8") as json_file: INTERNALERROR>          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ INTERNALERROR> FileNotFoundError: [Errno 2] 
+- `2027-01-01 12:51:45.680876+00:00` | Лендинг + мин ЛК (5 мин) | `landing_chatbot_icon` | Лендинг: иконка чат-бота | landing_chatbot_icon | landing | https://bid.gazprom-neft.ru/ | Лендинг: иконка чат-бота не отображается
+- `2027-01-01 17:46:03.879406+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 17:16:04.381511+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 17:11:03.593342+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 17:06:02.390614+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 17:01:04.335470+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 16:56:04.772855+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 16:51:04.146626+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 16:46:00.785176+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 16:41:06.003602+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 16:36:03.622920+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 16:31:03.148697+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 16:26:07.334824+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 16:21:02.454562+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 16:16:05.290238+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 16:11:02.602360+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 16:06:04.851108+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 16:01:05.569107+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 15:56:04.222063+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 15:51:05.278526+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 15:46:03.137596+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 15:16:06.062634+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 15:11:03.286390+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 15:06:03.641062+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 15:01:05.718236+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 14:56:04.133915+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 14:51:04.570718+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 14:46:04.161822+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 14:41:05.416085+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 14:36:04.617955+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 14:31:05.083449+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 14:26:02.788675+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 14:21:08.391769+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 14:16:03.985723+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 14:11:04.999676+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 14:06:05.423339+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 14:01:06.269089+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 13:56:04.604824+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 13:51:04.482445+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 13:46:04.650785+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 13:16:04.904473+00:00` | Лендинг + мин ЛК (5 мин) | `lk_auth_login` | ЛК: вход (логин + 2FA) | lk_auth_login | lk | https://lk.bid.gazprom-neft.ru/service-providers | Message:
+- `2027-01-01 17:41:38.705769+00:00` | Боевой прогон ЛК (2 ч) | `pytest` | Pytest: упало 5 из 5 | INTERNALERROR>     self._report_item(result) INTERNALERROR>   File "/opt/test_BID_AI/.venv/lib/python3.12/site-packages/allure_commons/logger.py", line 25, in _report_item INTERNALERROR>     with io.open(self._report_dir / filename, "w", encoding="utf8") as json_file: INTERNALERROR>          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ INTERNALERROR> FileNotFoundError: [Errno 2] 
+- `2027-01-01 15:41:43.755505+00:00` | Боевой прогон ЛК (2 ч) | `pytest` | Pytest: упало 5 из 5 | INTERNALERROR>     self._report_item(result) INTERNALERROR>   File "/opt/test_BID_AI/.venv/lib/python3.12/site-packages/allure_commons/logger.py", line 25, in _report_item INTERNALERROR>     with io.open(self._report_dir / filename, "w", encoding="utf8") as json_file: INTERNALERROR>          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ INTERNALERROR> FileNotFoundError: [Errno 2] 
+- `2027-01-01 13:41:31.970221+00:00` | Боевой прогон ЛК (2 ч) | `pytest` | Pytest: упало 5 из 5 | INTERNALERROR>     self._report_item(result) INTERNALERROR>   File "/opt/test_BID_AI/.venv/lib/python3.12/site-packages/allure_commons/logger.py", line 25, in _report_item INTERNALERROR>     with io.open(self._report_dir / filename, "w", encoding="utf8") as json_file: INTERNALERROR>          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ INTERNALERROR> FileNotFoundError: [Errno 2] 
+- `2027-01-01 11:41:51.456390+00:00` | Боевой прогон ЛК (2 ч) | `pytest` | Pytest: упало 5 из 5 | INTERNALERROR>     self._report_item(result) INTERNALERROR>   File "/opt/test_BID_AI/.venv/lib/python3.12/site-packages/allure_commons/logger.py", line 25, in _report_item INTERNALERROR>     with io.open(self._report_dir / filename, "w", encoding="utf8") as json_file: INTERNALERROR>          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ INTERNALERROR> FileNotFoundError: [Errno 2] 
+- `2027-01-01 09:41:22.070681+00:00` | Боевой прогон ЛК (2 ч) | `pytest` | Pytest: упало 5 из 5 | INTERNALERROR>     self._report_item(result) INTERNALERROR>   File "/opt/test_BID_AI/.venv/lib/python3.12/site-packages/allure_commons/logger.py", line 25, in _report_item INTERNALERROR>     with io.open(self._report_dir / filename, "w", encoding="utf8") as json_file: INTERNALERROR>          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ INTERNALERROR> FileNotFoundError: [Errno 2] 
+- `2027-01-01 07:41:14.891167+00:00` | Боевой прогон ЛК (2 ч) | `pytest` | Pytest: упало 5 из 5 | INTERNALERROR>     self._report_item(result) INTERNALERROR>   File "/opt/test_BID_AI/.venv/lib/python3.12/site-packages/allure_commons/logger.py", line 25, in _report_item INTERNALERROR>     with io.open(self._report_dir / filename, "w", encoding="utf8") as json_file: INTERNALERROR>          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ INTERNALERROR> FileNotFoundError: [Errno 2] 
 
 ## health.log (FAIL/ERROR/WARN/ImportError)
 
 ```
-[FAIL] lk_auth_login 14272ms Message:
+[FAIL] lk_auth_login 14648ms Message:
 Alert suppressed: health failure classified as autotest (UI flake / Chrome/WebDriver) — Grafana orange; not paging as LK/PROD down
-Health monitor finished in 57.8s — FAIL_AUTOTEST (run_status=autotest)
-[FAIL] lk_auth_login 14320ms Message:
+Health monitor finished in 62.7s — FAIL_AUTOTEST (run_status=autotest)
+[FAIL] lk_auth_login 14138ms Message:
 Alert suppressed: health failure classified as autotest (UI flake / Chrome/WebDriver) — Grafana orange; not paging as LK/PROD down
-Health monitor finished in 57.9s — FAIL_AUTOTEST (run_status=autotest)
-[FAIL] lk_auth_login 14303ms Message:
+Health monitor finished in 60.6s — FAIL_AUTOTEST (run_status=autotest)
+[FAIL] lk_auth_login 15046ms Message:
 Alert suppressed: health failure classified as autotest (UI flake / Chrome/WebDriver) — Grafana orange; not paging as LK/PROD down
-Health monitor finished in 57.7s — FAIL_AUTOTEST (run_status=autotest)
-[FAIL] lk_auth_login 14461ms Message:
+Health monitor finished in 61.1s — FAIL_AUTOTEST (run_status=autotest)
+[FAIL] lk_auth_login 14509ms Message:
 Alert suppressed: health failure classified as autotest (UI flake / Chrome/WebDriver) — Grafana orange; not paging as LK/PROD down
-Health monitor finished in 58.6s — FAIL_AUTOTEST (run_status=autotest)
-[FAIL] lk_auth_login 14284ms Message:
+Health monitor finished in 59.7s — FAIL_AUTOTEST (run_status=autotest)
+[FAIL] lk_auth_login 14877ms Message:
 Alert suppressed: health failure classified as autotest (UI flake / Chrome/WebDriver) — Grafana orange; not paging as LK/PROD down
-Health monitor finished in 59.6s — FAIL_AUTOTEST (run_status=autotest)
-[FAIL] lk_auth_login 14630ms Message:
+Health monitor finished in 61.3s — FAIL_AUTOTEST (run_status=autotest)
+[FAIL] lk_auth_login 14679ms Message:
 Alert suppressed: health failure classified as autotest (UI flake / Chrome/WebDriver) — Grafana orange; not paging as LK/PROD down
-Health monitor finished in 58.4s — FAIL_AUTOTEST (run_status=autotest)
-[FAIL] lk_auth_login 14269ms Message:
+Health monitor finished in 60.4s — FAIL_AUTOTEST (run_status=autotest)
+[FAIL] lk_auth_login 14952ms Message:
 Alert suppressed: health failure classified as autotest (UI flake / Chrome/WebDriver) — Grafana orange; not paging as LK/PROD down
-Health monitor finished in 58.1s — FAIL_AUTOTEST (run_status=autotest)
-[FAIL] lk_auth_login 14361ms Message:
+Health monitor finished in 60.7s — FAIL_AUTOTEST (run_status=autotest)
+[FAIL] lk_auth_login 14362ms Message:
 Alert suppressed: health failure classified as autotest (UI flake / Chrome/WebDriver) — Grafana orange; not paging as LK/PROD down
-Health monitor finished in 57.4s — FAIL_AUTOTEST (run_status=autotest)
-[FAIL] lk_auth_login 14302ms Message:
+Health monitor finished in 60.8s — FAIL_AUTOTEST (run_status=autotest)
+[FAIL] lk_auth_login 14570ms Message:
 Alert suppressed: health failure classified as autotest (UI flake / Chrome/WebDriver) — Grafana orange; not paging as LK/PROD down
-Health monitor finished in 58.6s — FAIL_AUTOTEST (run_status=autotest)
-[FAIL] lk_auth_login 14284ms Message:
+Health monitor finished in 60.7s — FAIL_AUTOTEST (run_status=autotest)
+[FAIL] lk_auth_login 14602ms Message:
 Alert suppressed: health failure classified as autotest (UI flake / Chrome/WebDriver) — Grafana orange; not paging as LK/PROD down
-Health monitor finished in 57.4s — FAIL_AUTOTEST (run_status=autotest)
+Health monitor finished in 59.9s — FAIL_AUTOTEST (run_status=autotest)
 ```
 
 ## lk-pytest.log (FAIL/ERROR/ImportError|failed=)
