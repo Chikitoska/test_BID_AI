@@ -153,6 +153,19 @@ def is_monitor_disk_full(error: str) -> bool:
     )
 
 
+def is_allure_harness_error(error: str) -> bool:
+    """Allure --alluredir удалён во время pytest (vps_free_disk) — harness, не PROD."""
+    lower = (error or "").lower()
+    if "filenotfounderror" not in lower and "[errno 2]" not in lower:
+        return False
+    return (
+        "allure_commons" in lower
+        or "--alluredir" in lower
+        or "alluredir=" in lower
+        or "_report_item" in lower
+    )
+
+
 _LK_USER_COMPANY_CHECKS = frozenset({"lk_user_fio", "lk_company_badge"})
 _LK_USER_COMPANY_TESTS = (
     "test_company_name_in_lk",
@@ -253,7 +266,7 @@ def is_autotest_error(error: str) -> bool:
         or is_accreditation_miss(error=error)
     ):
         return False
-    if is_monitor_disk_full(error):
+    if is_monitor_disk_full(error) or is_allure_harness_error(error):
         return True
     return (
         is_chrome_infra_error(error)

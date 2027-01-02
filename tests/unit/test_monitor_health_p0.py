@@ -6,6 +6,7 @@ from monitor.checks import CheckResult
 from monitor.health_classify import (
     classify_health_failure,
     health_run_status,
+    is_allure_harness_error,
     is_autotest_error,
     is_chrome_infra_error,
     is_lk_ms_data_miss,
@@ -310,6 +311,31 @@ def test_classify_lk_pytest_enospc_is_autotest_not_prod(monkeypatch, tmp_path) -
     monkeypatch.setattr(st, "ALERT_STATE_FILE", tmp_path / "alert_state.json")
     assert (
         should_send_lk_pytest_telegram(overall_ok=False, pytest_output=out, failed=1, total=0)
+        is False
+    )
+
+
+def test_classify_lk_pytest_allure_filenotfound_is_autotest_not_prod(monkeypatch, tmp_path) -> None:
+    out = (
+        "INTERNALERROR>     self._report_item(result)\n"
+        "INTERNALERROR>   File \"/opt/test_BID_AI/.venv/lib/python3.12/site-packages/"
+        "allure_commons/logger.py\", line 25, in _report_item\n"
+        "INTERNALERROR>     with io.open(self._report_dir / filename, \"w\", encoding=\"utf8\") "
+        "as json_file:\n"
+        "INTERNALERROR> FileNotFoundError: [Errno 2] No such file or directory: "
+        "'/opt/test_BID_AI/allure-results/lk-20270102-0523/result.json'\n"
+    )
+    assert is_allure_harness_error(out) is True
+    assert is_autotest_error(out) is True
+    # 5/5 INTERNALERROR без этой ветки уходило в prod (mass_fail).
+    assert classify_lk_pytest_failure(out, failed=5, total=5) == "autotest"
+    import monitor.config as cfg
+    import monitor.state as st
+
+    monkeypatch.setattr(cfg, "ALERT_STATE_FILE", tmp_path / "alert_state.json")
+    monkeypatch.setattr(st, "ALERT_STATE_FILE", tmp_path / "alert_state.json")
+    assert (
+        should_send_lk_pytest_telegram(overall_ok=False, pytest_output=out, failed=5, total=5)
         is False
     )
 
