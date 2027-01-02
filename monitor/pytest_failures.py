@@ -6,6 +6,7 @@ import re
 from typing import Literal
 
 from monitor.health_classify import (
+    is_allure_harness_error,
     is_autotest_error,
     is_chrome_infra_error,
     is_hard_chrome_crash,
@@ -131,7 +132,7 @@ def classify_lk_pytest_failure(output: str, *, failed: int = 0, total: int = 0) 
     if prod_hit:
         return "prod"
 
-    if _is_monitor_disk_full(lower):
+    if _is_monitor_disk_full(lower) or is_allure_harness_error(text):
         return "autotest"
 
     events = parse_pytest_failures(text)
